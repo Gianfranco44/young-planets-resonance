@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24558579.svg)](https://doi.org/10.5281/zenodo.24558579)
 
-Code and data for the Research Note *"Youth Raises the Incidence of Near-resonant Planet Pairs: A Causal Re-analysis"* (in preparation for RNAAS).
+Code and data for the Research Note *"Youth Raises the Incidence of Near-resonant Planet Pairs: A Causal Re-analysis"* submitted to *Research Notes of the AAS* on 2026-11-27 (manuscript AAS84163; under editorial consideration).
 
 **Question.** Are planet pairs in young systems more often near a first-order mean-motion commensurability *because* the systems are young, once confounders are adjusted for and a negative control is applied?
 
@@ -69,7 +69,7 @@ Code comments, variable names and console output are in Spanish.
 
 ## Data sources
 
-- NASA Exoplanet Archive (Akeson et al. 2013, PASP 125, 989), tables `pscomppars` and `cumulative`, queried on 2026-11-26. This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.
+- NASA Exoplanet Archive (Akeson et al. 2013, PASP 125, 989), tables `pscomppars` ([doi:10.26133/NEA13](https://doi.org/10.26133/NEA13)) and `cumulative` ([doi:10.26133/NEA4](https://doi.org/10.26133/NEA4)), queried on 2026-11-26. This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.
 - Bouma, L. G., et al. 2024, *Ages of Stars and Planets in the Kepler Field Younger Than Four Billion Years*, ApJ, 976, 234 ([arXiv:2410.06246](https://arxiv.org/abs/2410.06246)).
 
 ## Related work
